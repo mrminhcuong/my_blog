@@ -1,0 +1,31 @@
+{
+  "name": "my-blog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start":" nodemon --inspect index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrminhcuong/my_blog.git"
+  },
+  "keywords": [
+    "blog",
+    "cybersecurity",
+    "project"
+  ],
+  "author": "minh_cuong",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mrminhcuong/my_blog/issues"
+  },
+  "homepage": "https://github.com/mrminhcuong/my_blog#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
